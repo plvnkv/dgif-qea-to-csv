@@ -1,0 +1,20 @@
+[project]
+name = "dgif-qea-to-csv"
+version = "0.1.0"
+description = "Export DGIF Content Workbook View tables from QEA to CSV"
+readme = "README.md"
+authors = [
+    { name = "plvnkv", email = "42316799+plvnkv@users.noreply.github.com" }
+]
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+dgif-qea-to-csv = "dgif_qea_to_csv:main"
+
+[dependency-groups]
+dev = ["openpyxl>=3.1.5,<4"]
+
+[build-system]
+requires = ["uv_build>=0.13.14,<0.14.0"]
+build-backend = "uv_build"
